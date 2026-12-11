@@ -1,0 +1,16 @@
+fedavg R=10: 0.102+/-0.207
+fedavg R=20: 0.428+/-0.337
+fedavg R=30: 0.688+/-0.104
+fedavg R=45: 0.778+/-0.030
+fedavg R=60: 0.780+/-0.031
+multikrum R=10: 0.102+/-0.207
+multikrum R=20: 0.428+/-0.337
+multikrum R=30: 0.688+/-0.104
+multikrum R=45: 0.778+/-0.030
+multikrum R=60: 0.780+/-0.031
+fltrust R=10: 0.000+/-0.000
+fltrust R=20: 0.000+/-0.000
+fltrust R=30: 0.000+/-0.000
+fltrust R=45: 0.183+/-0.225
+fltrust R=60: 0.443+/-0.309
+ALL DONE

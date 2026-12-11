@@ -1,0 +1,4 @@
+z3 5.1.0  |  BMC depth K=12, rounds T=3
+  I2 (ordering: no out-of-order/gap commit): HELD (unsat, no counterexample)
+  I3 (unique canonical finalisation): HELD (unsat, no counterexample)
+  I5 (invalidation -> attempt a+1 on recommit): HELD (unsat, no counterexample)

@@ -1,0 +1,75 @@
+CICIoT2023 loaded: train (40000, 46), test (10000, 46)
+fedavg seed 0 done
+fedavg seed 1 done
+fedavg seed 2 done
+fedavg seed 3 done
+fedavg seed 4 done
+fedavg seed 5 done
+fedavg seed 6 done
+fedavg seed 7 done
+fedavg seed 8 done
+fedavg seed 9 done
+multikrum seed 0 done
+multikrum seed 1 done
+multikrum seed 2 done
+multikrum seed 3 done
+multikrum seed 4 done
+multikrum seed 5 done
+multikrum seed 6 done
+multikrum seed 7 done
+multikrum seed 8 done
+multikrum seed 9 done
+trimmed_mean seed 0 done
+trimmed_mean seed 1 done
+trimmed_mean seed 2 done
+trimmed_mean seed 3 done
+trimmed_mean seed 4 done
+trimmed_mean seed 5 done
+trimmed_mean seed 6 done
+trimmed_mean seed 7 done
+trimmed_mean seed 8 done
+trimmed_mean seed 9 done
+fltrust seed 0 done
+fltrust seed 1 done
+fltrust seed 2 done
+fltrust seed 3 done
+fltrust seed 4 done
+fltrust seed 5 done
+fltrust seed 6 done
+fltrust seed 7 done
+fltrust seed 8 done
+fltrust seed 9 done
+rfa seed 0 done
+rfa seed 1 done
+rfa seed 2 done
+rfa seed 3 done
+rfa seed 4 done
+rfa seed 5 done
+rfa seed 6 done
+rfa seed 7 done
+rfa seed 8 done
+rfa seed 9 done
+median seed 0 done
+median seed 1 done
+median seed 2 done
+median seed 3 done
+median seed 4 done
+median seed 5 done
+median seed 6 done
+median seed 7 done
+median seed 8 done
+median seed 9 done
+
+=== CICIoT2023 detection ===
+  E10_unrelated_model    60/60
+  E11_withhold_payload   60/60
+  E15_session_replay     60/60
+  E1_omission            60/60
+  E2_duplicate           60/60
+  E3_alter_update        60/60
+  E4_wrong_weight        60/60
+  E5_wrong_selection     10/10
+  E6_alter_witness       60/60
+  E9_wrong_config        50/50
+  honest false positives: 0/60
+  TOTAL detected: 540/540

@@ -1,0 +1,21 @@
+{
+  "_baseline_mb": 295.4,
+  "fedavg|K20": 83.6,
+  "fedavg|K50": 89.4,
+  "fedavg|K100": 95.2,
+  "multikrum|K20": 85.9,
+  "multikrum|K50": 91.7,
+  "multikrum|K100": 97.3,
+  "fltrust|K20": 88.6,
+  "fltrust|K50": 92.1,
+  "fltrust|K100": 101.1,
+  "median|K20": 86.9,
+  "median|K50": 91.6,
+  "median|K100": 99.6,
+  "trimmed_mean|K20": 88.0,
+  "trimmed_mean|K50": 89.6,
+  "trimmed_mean|K100": 100.2,
+  "rfa|K20": 89.4,
+  "rfa|K50": 91.1,
+  "rfa|K100": 102.9
+}

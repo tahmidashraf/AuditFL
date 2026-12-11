@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/
+tables/
+figures/
+paper_tables_v10/
+.pytest_cache/

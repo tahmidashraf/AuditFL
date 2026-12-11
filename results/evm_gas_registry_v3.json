@@ -1,0 +1,34 @@
+{
+  "compiler": "solc 0.8.24 (py-solc-x, opt runs=200)",
+  "gas": {
+    "deploy": 1683959,
+    "createSession": 188168,
+    "commitRound_first": 121414,
+    "commitRound_steady": 107498,
+    "challenge_first": 170686,
+    "challenge_second_distinct": 153740,
+    "respond": 37055
+  },
+  "security_checks": {
+    "distinct_second_challenge_accepted": true,
+    "duplicate_evidence_reverts": true,
+    "same_address_twice_reverts": true,
+    "no_bond_reverts": true,
+    "queue_full_reverts": true,
+    "queue_len_is_max": true,
+    "invalidation_rolls_back_lastRound": true,
+    "invalidation_rolls_back_lastCommitment": true,
+    "recommit_after_invalidation_ok": true,
+    "unauthorized_commit_reverts": true,
+    "out_of_order_reverts": true,
+    "challenge_after_window_reverts": true
+  },
+  "storage": {
+    "round_base_slots": 3,
+    "per_challenge_slots": 2,
+    "session_slots_one_time": 9,
+    "onchain_bytes_commitment": 32,
+    "note": "O(1) in K and d; per-round base is a small constant plus bounded challenge metadata"
+  },
+  "note": "real py-evm; V3 multi-challenge anti-griefing + invalidation rollback"
+}

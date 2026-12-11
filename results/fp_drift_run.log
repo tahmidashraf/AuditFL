@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "E:\PHD Application\AI Business\AuditableRobustFL\bench_fp_drift.py", line 76, in <module>
+    print(f"{n:11s} final||d\u03b8||={d['final_drift_norm_mean']:.3e}  cum={d['cumulative_pathlen_mean']:.3e}  bias={d['bias_ratio_mean']:.2f}")
+  File "C:\Program Files\Python310\lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+UnicodeEncodeError: 'charmap' codec can't encode character '\u03b8' in position 20: character maps to <undefined>

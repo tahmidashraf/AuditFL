@@ -1,0 +1,80 @@
+[
+  {
+    "task": "binary",
+    "config": "original",
+    "rows_before": 157800,
+    "duplicates_removed": 0,
+    "features_ablated": [],
+    "n_features": 109,
+    "train_test_overlap": 1308,
+    "test_n": 47339,
+    "overlap_frac": 0.02763049494074653,
+    "logistic_f1": 1.0,
+    "stump_f1": 1.0,
+    "random_label_f1": 0.916566537356815,
+    "majority_f1": 0.9165789353229277
+  },
+  {
+    "task": "binary",
+    "config": "dedup+ablated",
+    "rows_before": 157800,
+    "duplicates_removed": 814,
+    "features_ablated": [
+      "tcp.seq",
+      "tcp.ack",
+      "tcp.ack_raw",
+      "icmp.seq_le",
+      "udp.time_delta",
+      "http.tls_port",
+      "mbtcp.trans_id",
+      "mbtcp.unit_id"
+    ],
+    "n_features": 98,
+    "train_test_overlap": 5558,
+    "test_n": 47095,
+    "overlap_frac": 0.11801677460452277,
+    "logistic_f1": 1.0,
+    "stump_f1": 1.0,
+    "random_label_f1": 0.9161104718066744,
+    "majority_f1": 0.9161104718066744
+  },
+  {
+    "task": "multiclass",
+    "config": "original",
+    "rows_before": 157800,
+    "duplicates_removed": 0,
+    "features_ablated": [],
+    "n_features": 108,
+    "train_test_overlap": 1322,
+    "test_n": 47334,
+    "overlap_frac": 0.02792918409599865,
+    "logistic_f1": 0.7331511382536097,
+    "stump_f1": 0.07972878606987588,
+    "random_label_f1": 0.0176309963099631,
+    "majority_f1": 0.017794376098418278
+  },
+  {
+    "task": "multiclass",
+    "config": "dedup+ablated",
+    "rows_before": 157800,
+    "duplicates_removed": 814,
+    "features_ablated": [
+      "tcp.seq",
+      "tcp.ack",
+      "tcp.ack_raw",
+      "icmp.seq_le",
+      "udp.time_delta",
+      "http.tls_port",
+      "mbtcp.trans_id",
+      "mbtcp.unit_id"
+    ],
+    "n_features": 102,
+    "train_test_overlap": 5579,
+    "test_n": 47090,
+    "overlap_frac": 0.11847526014015715,
+    "logistic_f1": 0.6847288940524884,
+    "stump_f1": 0.07980097699457141,
+    "random_label_f1": 0.01788103039897893,
+    "majority_f1": 0.0178742184626701
+  }
+]

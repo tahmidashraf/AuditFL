@@ -1,0 +1,23 @@
+{
+  "compiler": "solc 0.8.24 (py-solc-x, opt runs=200)",
+  "gas": {
+    "deploy": 1505841,
+    "createSession": 187845,
+    "commitRound_first": 118613,
+    "commitRound_steady": 84797,
+    "challenge": 128004,
+    "respond": 61206,
+    "resolve_upheld": 51682
+  },
+  "security_checks": {
+    "challenge_without_bond_reverts": true,
+    "duplicate_challenge_reverts": true,
+    "second_challenger_same_round_reverts": true,
+    "unauthorized_commit_reverts": true,
+    "out_of_order_reverts": true,
+    "challenge_after_window_reverts": true,
+    "false_challenger_bond_slashed_to_coord": true,
+    "finalize_unchallenged_ok": true
+  },
+  "note": "real py-evm receipts; bonded DoS-resistant challenge lifecycle"
+}

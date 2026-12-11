@@ -1,0 +1,1802 @@
+{
+ "fedavg|s0|honest": {
+  "false_positive": false
+ },
+ "fedavg|s0|E1_omission": {
+  "detected": true
+ },
+ "fedavg|s0|E2_duplicate": {
+  "detected": true
+ },
+ "fedavg|s0|E3_alter_update": {
+  "detected": true
+ },
+ "fedavg|s0|E4_wrong_weight": {
+  "detected": true
+ },
+ "fedavg|s0|E6_alter_witness": {
+  "detected": true
+ },
+ "fedavg|s0|E10_unrelated_model": {
+  "detected": true
+ },
+ "fedavg|s0|E11_withhold_payload": {
+  "detected": true
+ },
+ "fedavg|s0|E15_session_replay": {
+  "detected": true
+ },
+ "fedavg|s0|E9_wrong_config": {
+  "detected": true
+ },
+ "fedavg|s1|honest": {
+  "false_positive": false
+ },
+ "fedavg|s1|E1_omission": {
+  "detected": true
+ },
+ "fedavg|s1|E2_duplicate": {
+  "detected": true
+ },
+ "fedavg|s1|E3_alter_update": {
+  "detected": true
+ },
+ "fedavg|s1|E4_wrong_weight": {
+  "detected": true
+ },
+ "fedavg|s1|E6_alter_witness": {
+  "detected": true
+ },
+ "fedavg|s1|E10_unrelated_model": {
+  "detected": true
+ },
+ "fedavg|s1|E11_withhold_payload": {
+  "detected": true
+ },
+ "fedavg|s1|E15_session_replay": {
+  "detected": true
+ },
+ "fedavg|s1|E9_wrong_config": {
+  "detected": true
+ },
+ "fedavg|s2|honest": {
+  "false_positive": false
+ },
+ "fedavg|s2|E1_omission": {
+  "detected": true
+ },
+ "fedavg|s2|E2_duplicate": {
+  "detected": true
+ },
+ "fedavg|s2|E3_alter_update": {
+  "detected": true
+ },
+ "fedavg|s2|E4_wrong_weight": {
+  "detected": true
+ },
+ "fedavg|s2|E6_alter_witness": {
+  "detected": true
+ },
+ "fedavg|s2|E10_unrelated_model": {
+  "detected": true
+ },
+ "fedavg|s2|E11_withhold_payload": {
+  "detected": true
+ },
+ "fedavg|s2|E15_session_replay": {
+  "detected": true
+ },
+ "fedavg|s2|E9_wrong_config": {
+  "detected": true
+ },
+ "fedavg|s3|honest": {
+  "false_positive": false
+ },
+ "fedavg|s3|E1_omission": {
+  "detected": true
+ },
+ "fedavg|s3|E2_duplicate": {
+  "detected": true
+ },
+ "fedavg|s3|E3_alter_update": {
+  "detected": true
+ },
+ "fedavg|s3|E4_wrong_weight": {
+  "detected": true
+ },
+ "fedavg|s3|E6_alter_witness": {
+  "detected": true
+ },
+ "fedavg|s3|E10_unrelated_model": {
+  "detected": true
+ },
+ "fedavg|s3|E11_withhold_payload": {
+  "detected": true
+ },
+ "fedavg|s3|E15_session_replay": {
+  "detected": true
+ },
+ "fedavg|s3|E9_wrong_config": {
+  "detected": true
+ },
+ "fedavg|s4|honest": {
+  "false_positive": false
+ },
+ "fedavg|s4|E1_omission": {
+  "detected": true
+ },
+ "fedavg|s4|E2_duplicate": {
+  "detected": true
+ },
+ "fedavg|s4|E3_alter_update": {
+  "detected": true
+ },
+ "fedavg|s4|E4_wrong_weight": {
+  "detected": true
+ },
+ "fedavg|s4|E6_alter_witness": {
+  "detected": true
+ },
+ "fedavg|s4|E10_unrelated_model": {
+  "detected": true
+ },
+ "fedavg|s4|E11_withhold_payload": {
+  "detected": true
+ },
+ "fedavg|s4|E15_session_replay": {
+  "detected": true
+ },
+ "fedavg|s4|E9_wrong_config": {
+  "detected": true
+ },
+ "fedavg|s5|honest": {
+  "false_positive": false
+ },
+ "fedavg|s5|E1_omission": {
+  "detected": true
+ },
+ "fedavg|s5|E2_duplicate": {
+  "detected": true
+ },
+ "fedavg|s5|E3_alter_update": {
+  "detected": true
+ },
+ "fedavg|s5|E4_wrong_weight": {
+  "detected": true
+ },
+ "fedavg|s5|E6_alter_witness": {
+  "detected": true
+ },
+ "fedavg|s5|E10_unrelated_model": {
+  "detected": true
+ },
+ "fedavg|s5|E11_withhold_payload": {
+  "detected": true
+ },
+ "fedavg|s5|E15_session_replay": {
+  "detected": true
+ },
+ "fedavg|s5|E9_wrong_config": {
+  "detected": true
+ },
+ "fedavg|s6|honest": {
+  "false_positive": false
+ },
+ "fedavg|s6|E1_omission": {
+  "detected": true
+ },
+ "fedavg|s6|E2_duplicate": {
+  "detected": true
+ },
+ "fedavg|s6|E3_alter_update": {
+  "detected": true
+ },
+ "fedavg|s6|E4_wrong_weight": {
+  "detected": true
+ },
+ "fedavg|s6|E6_alter_witness": {
+  "detected": true
+ },
+ "fedavg|s6|E10_unrelated_model": {
+  "detected": true
+ },
+ "fedavg|s6|E11_withhold_payload": {
+  "detected": true
+ },
+ "fedavg|s6|E15_session_replay": {
+  "detected": true
+ },
+ "fedavg|s6|E9_wrong_config": {
+  "detected": true
+ },
+ "fedavg|s7|honest": {
+  "false_positive": false
+ },
+ "fedavg|s7|E1_omission": {
+  "detected": true
+ },
+ "fedavg|s7|E2_duplicate": {
+  "detected": true
+ },
+ "fedavg|s7|E3_alter_update": {
+  "detected": true
+ },
+ "fedavg|s7|E4_wrong_weight": {
+  "detected": true
+ },
+ "fedavg|s7|E6_alter_witness": {
+  "detected": true
+ },
+ "fedavg|s7|E10_unrelated_model": {
+  "detected": true
+ },
+ "fedavg|s7|E11_withhold_payload": {
+  "detected": true
+ },
+ "fedavg|s7|E15_session_replay": {
+  "detected": true
+ },
+ "fedavg|s7|E9_wrong_config": {
+  "detected": true
+ },
+ "fedavg|s8|honest": {
+  "false_positive": false
+ },
+ "fedavg|s8|E1_omission": {
+  "detected": true
+ },
+ "fedavg|s8|E2_duplicate": {
+  "detected": true
+ },
+ "fedavg|s8|E3_alter_update": {
+  "detected": true
+ },
+ "fedavg|s8|E4_wrong_weight": {
+  "detected": true
+ },
+ "fedavg|s8|E6_alter_witness": {
+  "detected": true
+ },
+ "fedavg|s8|E10_unrelated_model": {
+  "detected": true
+ },
+ "fedavg|s8|E11_withhold_payload": {
+  "detected": true
+ },
+ "fedavg|s8|E15_session_replay": {
+  "detected": true
+ },
+ "fedavg|s8|E9_wrong_config": {
+  "detected": true
+ },
+ "fedavg|s9|honest": {
+  "false_positive": false
+ },
+ "fedavg|s9|E1_omission": {
+  "detected": true
+ },
+ "fedavg|s9|E2_duplicate": {
+  "detected": true
+ },
+ "fedavg|s9|E3_alter_update": {
+  "detected": true
+ },
+ "fedavg|s9|E4_wrong_weight": {
+  "detected": true
+ },
+ "fedavg|s9|E6_alter_witness": {
+  "detected": true
+ },
+ "fedavg|s9|E10_unrelated_model": {
+  "detected": true
+ },
+ "fedavg|s9|E11_withhold_payload": {
+  "detected": true
+ },
+ "fedavg|s9|E15_session_replay": {
+  "detected": true
+ },
+ "fedavg|s9|E9_wrong_config": {
+  "detected": true
+ },
+ "multikrum|s0|honest": {
+  "false_positive": false
+ },
+ "multikrum|s0|E1_omission": {
+  "detected": true
+ },
+ "multikrum|s0|E2_duplicate": {
+  "detected": true
+ },
+ "multikrum|s0|E3_alter_update": {
+  "detected": true
+ },
+ "multikrum|s0|E4_wrong_weight": {
+  "detected": true
+ },
+ "multikrum|s0|E6_alter_witness": {
+  "detected": true
+ },
+ "multikrum|s0|E10_unrelated_model": {
+  "detected": true
+ },
+ "multikrum|s0|E11_withhold_payload": {
+  "detected": true
+ },
+ "multikrum|s0|E15_session_replay": {
+  "detected": true
+ },
+ "multikrum|s0|E9_wrong_config": {
+  "detected": true
+ },
+ "multikrum|s0|E5_wrong_selection": {
+  "detected": true
+ },
+ "multikrum|s1|honest": {
+  "false_positive": false
+ },
+ "multikrum|s1|E1_omission": {
+  "detected": true
+ },
+ "multikrum|s1|E2_duplicate": {
+  "detected": true
+ },
+ "multikrum|s1|E3_alter_update": {
+  "detected": true
+ },
+ "multikrum|s1|E4_wrong_weight": {
+  "detected": true
+ },
+ "multikrum|s1|E6_alter_witness": {
+  "detected": true
+ },
+ "multikrum|s1|E10_unrelated_model": {
+  "detected": true
+ },
+ "multikrum|s1|E11_withhold_payload": {
+  "detected": true
+ },
+ "multikrum|s1|E15_session_replay": {
+  "detected": true
+ },
+ "multikrum|s1|E9_wrong_config": {
+  "detected": true
+ },
+ "multikrum|s1|E5_wrong_selection": {
+  "detected": true
+ },
+ "multikrum|s2|honest": {
+  "false_positive": false
+ },
+ "multikrum|s2|E1_omission": {
+  "detected": true
+ },
+ "multikrum|s2|E2_duplicate": {
+  "detected": true
+ },
+ "multikrum|s2|E3_alter_update": {
+  "detected": true
+ },
+ "multikrum|s2|E4_wrong_weight": {
+  "detected": true
+ },
+ "multikrum|s2|E6_alter_witness": {
+  "detected": true
+ },
+ "multikrum|s2|E10_unrelated_model": {
+  "detected": true
+ },
+ "multikrum|s2|E11_withhold_payload": {
+  "detected": true
+ },
+ "multikrum|s2|E15_session_replay": {
+  "detected": true
+ },
+ "multikrum|s2|E9_wrong_config": {
+  "detected": true
+ },
+ "multikrum|s2|E5_wrong_selection": {
+  "detected": true
+ },
+ "multikrum|s3|honest": {
+  "false_positive": false
+ },
+ "multikrum|s3|E1_omission": {
+  "detected": true
+ },
+ "multikrum|s3|E2_duplicate": {
+  "detected": true
+ },
+ "multikrum|s3|E3_alter_update": {
+  "detected": true
+ },
+ "multikrum|s3|E4_wrong_weight": {
+  "detected": true
+ },
+ "multikrum|s3|E6_alter_witness": {
+  "detected": true
+ },
+ "multikrum|s3|E10_unrelated_model": {
+  "detected": true
+ },
+ "multikrum|s3|E11_withhold_payload": {
+  "detected": true
+ },
+ "multikrum|s3|E15_session_replay": {
+  "detected": true
+ },
+ "multikrum|s3|E9_wrong_config": {
+  "detected": true
+ },
+ "multikrum|s3|E5_wrong_selection": {
+  "detected": true
+ },
+ "multikrum|s4|honest": {
+  "false_positive": false
+ },
+ "multikrum|s4|E1_omission": {
+  "detected": true
+ },
+ "multikrum|s4|E2_duplicate": {
+  "detected": true
+ },
+ "multikrum|s4|E3_alter_update": {
+  "detected": true
+ },
+ "multikrum|s4|E4_wrong_weight": {
+  "detected": true
+ },
+ "multikrum|s4|E6_alter_witness": {
+  "detected": true
+ },
+ "multikrum|s4|E10_unrelated_model": {
+  "detected": true
+ },
+ "multikrum|s4|E11_withhold_payload": {
+  "detected": true
+ },
+ "multikrum|s4|E15_session_replay": {
+  "detected": true
+ },
+ "multikrum|s4|E9_wrong_config": {
+  "detected": true
+ },
+ "multikrum|s4|E5_wrong_selection": {
+  "detected": true
+ },
+ "multikrum|s5|honest": {
+  "false_positive": false
+ },
+ "multikrum|s5|E1_omission": {
+  "detected": true
+ },
+ "multikrum|s5|E2_duplicate": {
+  "detected": true
+ },
+ "multikrum|s5|E3_alter_update": {
+  "detected": true
+ },
+ "multikrum|s5|E4_wrong_weight": {
+  "detected": true
+ },
+ "multikrum|s5|E6_alter_witness": {
+  "detected": true
+ },
+ "multikrum|s5|E10_unrelated_model": {
+  "detected": true
+ },
+ "multikrum|s5|E11_withhold_payload": {
+  "detected": true
+ },
+ "multikrum|s5|E15_session_replay": {
+  "detected": true
+ },
+ "multikrum|s5|E9_wrong_config": {
+  "detected": true
+ },
+ "multikrum|s5|E5_wrong_selection": {
+  "detected": true
+ },
+ "multikrum|s6|honest": {
+  "false_positive": false
+ },
+ "multikrum|s6|E1_omission": {
+  "detected": true
+ },
+ "multikrum|s6|E2_duplicate": {
+  "detected": true
+ },
+ "multikrum|s6|E3_alter_update": {
+  "detected": true
+ },
+ "multikrum|s6|E4_wrong_weight": {
+  "detected": true
+ },
+ "multikrum|s6|E6_alter_witness": {
+  "detected": true
+ },
+ "multikrum|s6|E10_unrelated_model": {
+  "detected": true
+ },
+ "multikrum|s6|E11_withhold_payload": {
+  "detected": true
+ },
+ "multikrum|s6|E15_session_replay": {
+  "detected": true
+ },
+ "multikrum|s6|E9_wrong_config": {
+  "detected": true
+ },
+ "multikrum|s6|E5_wrong_selection": {
+  "detected": true
+ },
+ "multikrum|s7|honest": {
+  "false_positive": false
+ },
+ "multikrum|s7|E1_omission": {
+  "detected": true
+ },
+ "multikrum|s7|E2_duplicate": {
+  "detected": true
+ },
+ "multikrum|s7|E3_alter_update": {
+  "detected": true
+ },
+ "multikrum|s7|E4_wrong_weight": {
+  "detected": true
+ },
+ "multikrum|s7|E6_alter_witness": {
+  "detected": true
+ },
+ "multikrum|s7|E10_unrelated_model": {
+  "detected": true
+ },
+ "multikrum|s7|E11_withhold_payload": {
+  "detected": true
+ },
+ "multikrum|s7|E15_session_replay": {
+  "detected": true
+ },
+ "multikrum|s7|E9_wrong_config": {
+  "detected": true
+ },
+ "multikrum|s7|E5_wrong_selection": {
+  "detected": true
+ },
+ "multikrum|s8|honest": {
+  "false_positive": false
+ },
+ "multikrum|s8|E1_omission": {
+  "detected": true
+ },
+ "multikrum|s8|E2_duplicate": {
+  "detected": true
+ },
+ "multikrum|s8|E3_alter_update": {
+  "detected": true
+ },
+ "multikrum|s8|E4_wrong_weight": {
+  "detected": true
+ },
+ "multikrum|s8|E6_alter_witness": {
+  "detected": true
+ },
+ "multikrum|s8|E10_unrelated_model": {
+  "detected": true
+ },
+ "multikrum|s8|E11_withhold_payload": {
+  "detected": true
+ },
+ "multikrum|s8|E15_session_replay": {
+  "detected": true
+ },
+ "multikrum|s8|E9_wrong_config": {
+  "detected": true
+ },
+ "multikrum|s8|E5_wrong_selection": {
+  "detected": true
+ },
+ "multikrum|s9|honest": {
+  "false_positive": false
+ },
+ "multikrum|s9|E1_omission": {
+  "detected": true
+ },
+ "multikrum|s9|E2_duplicate": {
+  "detected": true
+ },
+ "multikrum|s9|E3_alter_update": {
+  "detected": true
+ },
+ "multikrum|s9|E4_wrong_weight": {
+  "detected": true
+ },
+ "multikrum|s9|E6_alter_witness": {
+  "detected": true
+ },
+ "multikrum|s9|E10_unrelated_model": {
+  "detected": true
+ },
+ "multikrum|s9|E11_withhold_payload": {
+  "detected": true
+ },
+ "multikrum|s9|E15_session_replay": {
+  "detected": true
+ },
+ "multikrum|s9|E9_wrong_config": {
+  "detected": true
+ },
+ "multikrum|s9|E5_wrong_selection": {
+  "detected": true
+ },
+ "trimmed_mean|s0|honest": {
+  "false_positive": false
+ },
+ "trimmed_mean|s0|E1_omission": {
+  "detected": true
+ },
+ "trimmed_mean|s0|E2_duplicate": {
+  "detected": true
+ },
+ "trimmed_mean|s0|E3_alter_update": {
+  "detected": true
+ },
+ "trimmed_mean|s0|E4_wrong_weight": {
+  "detected": true
+ },
+ "trimmed_mean|s0|E6_alter_witness": {
+  "detected": true
+ },
+ "trimmed_mean|s0|E10_unrelated_model": {
+  "detected": true
+ },
+ "trimmed_mean|s0|E11_withhold_payload": {
+  "detected": true
+ },
+ "trimmed_mean|s0|E15_session_replay": {
+  "detected": true
+ },
+ "trimmed_mean|s0|E9_wrong_config": {
+  "detected": true
+ },
+ "trimmed_mean|s1|honest": {
+  "false_positive": false
+ },
+ "trimmed_mean|s1|E1_omission": {
+  "detected": true
+ },
+ "trimmed_mean|s1|E2_duplicate": {
+  "detected": true
+ },
+ "trimmed_mean|s1|E3_alter_update": {
+  "detected": true
+ },
+ "trimmed_mean|s1|E4_wrong_weight": {
+  "detected": true
+ },
+ "trimmed_mean|s1|E6_alter_witness": {
+  "detected": true
+ },
+ "trimmed_mean|s1|E10_unrelated_model": {
+  "detected": true
+ },
+ "trimmed_mean|s1|E11_withhold_payload": {
+  "detected": true
+ },
+ "trimmed_mean|s1|E15_session_replay": {
+  "detected": true
+ },
+ "trimmed_mean|s1|E9_wrong_config": {
+  "detected": true
+ },
+ "trimmed_mean|s2|honest": {
+  "false_positive": false
+ },
+ "trimmed_mean|s2|E1_omission": {
+  "detected": true
+ },
+ "trimmed_mean|s2|E2_duplicate": {
+  "detected": true
+ },
+ "trimmed_mean|s2|E3_alter_update": {
+  "detected": true
+ },
+ "trimmed_mean|s2|E4_wrong_weight": {
+  "detected": true
+ },
+ "trimmed_mean|s2|E6_alter_witness": {
+  "detected": true
+ },
+ "trimmed_mean|s2|E10_unrelated_model": {
+  "detected": true
+ },
+ "trimmed_mean|s2|E11_withhold_payload": {
+  "detected": true
+ },
+ "trimmed_mean|s2|E15_session_replay": {
+  "detected": true
+ },
+ "trimmed_mean|s2|E9_wrong_config": {
+  "detected": true
+ },
+ "trimmed_mean|s3|honest": {
+  "false_positive": false
+ },
+ "trimmed_mean|s3|E1_omission": {
+  "detected": true
+ },
+ "trimmed_mean|s3|E2_duplicate": {
+  "detected": true
+ },
+ "trimmed_mean|s3|E3_alter_update": {
+  "detected": true
+ },
+ "trimmed_mean|s3|E4_wrong_weight": {
+  "detected": true
+ },
+ "trimmed_mean|s3|E6_alter_witness": {
+  "detected": true
+ },
+ "trimmed_mean|s3|E10_unrelated_model": {
+  "detected": true
+ },
+ "trimmed_mean|s3|E11_withhold_payload": {
+  "detected": true
+ },
+ "trimmed_mean|s3|E15_session_replay": {
+  "detected": true
+ },
+ "trimmed_mean|s3|E9_wrong_config": {
+  "detected": true
+ },
+ "trimmed_mean|s4|honest": {
+  "false_positive": false
+ },
+ "trimmed_mean|s4|E1_omission": {
+  "detected": true
+ },
+ "trimmed_mean|s4|E2_duplicate": {
+  "detected": true
+ },
+ "trimmed_mean|s4|E3_alter_update": {
+  "detected": true
+ },
+ "trimmed_mean|s4|E4_wrong_weight": {
+  "detected": true
+ },
+ "trimmed_mean|s4|E6_alter_witness": {
+  "detected": true
+ },
+ "trimmed_mean|s4|E10_unrelated_model": {
+  "detected": true
+ },
+ "trimmed_mean|s4|E11_withhold_payload": {
+  "detected": true
+ },
+ "trimmed_mean|s4|E15_session_replay": {
+  "detected": true
+ },
+ "trimmed_mean|s4|E9_wrong_config": {
+  "detected": true
+ },
+ "trimmed_mean|s5|honest": {
+  "false_positive": false
+ },
+ "trimmed_mean|s5|E1_omission": {
+  "detected": true
+ },
+ "trimmed_mean|s5|E2_duplicate": {
+  "detected": true
+ },
+ "trimmed_mean|s5|E3_alter_update": {
+  "detected": true
+ },
+ "trimmed_mean|s5|E4_wrong_weight": {
+  "detected": true
+ },
+ "trimmed_mean|s5|E6_alter_witness": {
+  "detected": true
+ },
+ "trimmed_mean|s5|E10_unrelated_model": {
+  "detected": true
+ },
+ "trimmed_mean|s5|E11_withhold_payload": {
+  "detected": true
+ },
+ "trimmed_mean|s5|E15_session_replay": {
+  "detected": true
+ },
+ "trimmed_mean|s5|E9_wrong_config": {
+  "detected": true
+ },
+ "trimmed_mean|s6|honest": {
+  "false_positive": false
+ },
+ "trimmed_mean|s6|E1_omission": {
+  "detected": true
+ },
+ "trimmed_mean|s6|E2_duplicate": {
+  "detected": true
+ },
+ "trimmed_mean|s6|E3_alter_update": {
+  "detected": true
+ },
+ "trimmed_mean|s6|E4_wrong_weight": {
+  "detected": true
+ },
+ "trimmed_mean|s6|E6_alter_witness": {
+  "detected": true
+ },
+ "trimmed_mean|s6|E10_unrelated_model": {
+  "detected": true
+ },
+ "trimmed_mean|s6|E11_withhold_payload": {
+  "detected": true
+ },
+ "trimmed_mean|s6|E15_session_replay": {
+  "detected": true
+ },
+ "trimmed_mean|s6|E9_wrong_config": {
+  "detected": true
+ },
+ "trimmed_mean|s7|honest": {
+  "false_positive": false
+ },
+ "trimmed_mean|s7|E1_omission": {
+  "detected": true
+ },
+ "trimmed_mean|s7|E2_duplicate": {
+  "detected": true
+ },
+ "trimmed_mean|s7|E3_alter_update": {
+  "detected": true
+ },
+ "trimmed_mean|s7|E4_wrong_weight": {
+  "detected": true
+ },
+ "trimmed_mean|s7|E6_alter_witness": {
+  "detected": true
+ },
+ "trimmed_mean|s7|E10_unrelated_model": {
+  "detected": true
+ },
+ "trimmed_mean|s7|E11_withhold_payload": {
+  "detected": true
+ },
+ "trimmed_mean|s7|E15_session_replay": {
+  "detected": true
+ },
+ "trimmed_mean|s7|E9_wrong_config": {
+  "detected": true
+ },
+ "trimmed_mean|s8|honest": {
+  "false_positive": false
+ },
+ "trimmed_mean|s8|E1_omission": {
+  "detected": true
+ },
+ "trimmed_mean|s8|E2_duplicate": {
+  "detected": true
+ },
+ "trimmed_mean|s8|E3_alter_update": {
+  "detected": true
+ },
+ "trimmed_mean|s8|E4_wrong_weight": {
+  "detected": true
+ },
+ "trimmed_mean|s8|E6_alter_witness": {
+  "detected": true
+ },
+ "trimmed_mean|s8|E10_unrelated_model": {
+  "detected": true
+ },
+ "trimmed_mean|s8|E11_withhold_payload": {
+  "detected": true
+ },
+ "trimmed_mean|s8|E15_session_replay": {
+  "detected": true
+ },
+ "trimmed_mean|s8|E9_wrong_config": {
+  "detected": true
+ },
+ "trimmed_mean|s9|honest": {
+  "false_positive": false
+ },
+ "trimmed_mean|s9|E1_omission": {
+  "detected": true
+ },
+ "trimmed_mean|s9|E2_duplicate": {
+  "detected": true
+ },
+ "trimmed_mean|s9|E3_alter_update": {
+  "detected": true
+ },
+ "trimmed_mean|s9|E4_wrong_weight": {
+  "detected": true
+ },
+ "trimmed_mean|s9|E6_alter_witness": {
+  "detected": true
+ },
+ "trimmed_mean|s9|E10_unrelated_model": {
+  "detected": true
+ },
+ "trimmed_mean|s9|E11_withhold_payload": {
+  "detected": true
+ },
+ "trimmed_mean|s9|E15_session_replay": {
+  "detected": true
+ },
+ "trimmed_mean|s9|E9_wrong_config": {
+  "detected": true
+ },
+ "fltrust|s0|honest": {
+  "false_positive": false
+ },
+ "fltrust|s0|E1_omission": {
+  "detected": true
+ },
+ "fltrust|s0|E2_duplicate": {
+  "detected": true
+ },
+ "fltrust|s0|E3_alter_update": {
+  "detected": true
+ },
+ "fltrust|s0|E4_wrong_weight": {
+  "detected": true
+ },
+ "fltrust|s0|E6_alter_witness": {
+  "detected": true
+ },
+ "fltrust|s0|E10_unrelated_model": {
+  "detected": true
+ },
+ "fltrust|s0|E11_withhold_payload": {
+  "detected": true
+ },
+ "fltrust|s0|E15_session_replay": {
+  "detected": true
+ },
+ "fltrust|s0|E9_wrong_config": {
+  "detected": true
+ },
+ "fltrust|s1|honest": {
+  "false_positive": false
+ },
+ "fltrust|s1|E1_omission": {
+  "detected": true
+ },
+ "fltrust|s1|E2_duplicate": {
+  "detected": true
+ },
+ "fltrust|s1|E3_alter_update": {
+  "detected": true
+ },
+ "fltrust|s1|E4_wrong_weight": {
+  "detected": true
+ },
+ "fltrust|s1|E6_alter_witness": {
+  "detected": true
+ },
+ "fltrust|s1|E10_unrelated_model": {
+  "detected": true
+ },
+ "fltrust|s1|E11_withhold_payload": {
+  "detected": true
+ },
+ "fltrust|s1|E15_session_replay": {
+  "detected": true
+ },
+ "fltrust|s1|E9_wrong_config": {
+  "detected": true
+ },
+ "fltrust|s2|honest": {
+  "false_positive": false
+ },
+ "fltrust|s2|E1_omission": {
+  "detected": true
+ },
+ "fltrust|s2|E2_duplicate": {
+  "detected": true
+ },
+ "fltrust|s2|E3_alter_update": {
+  "detected": true
+ },
+ "fltrust|s2|E4_wrong_weight": {
+  "detected": true
+ },
+ "fltrust|s2|E6_alter_witness": {
+  "detected": true
+ },
+ "fltrust|s2|E10_unrelated_model": {
+  "detected": true
+ },
+ "fltrust|s2|E11_withhold_payload": {
+  "detected": true
+ },
+ "fltrust|s2|E15_session_replay": {
+  "detected": true
+ },
+ "fltrust|s2|E9_wrong_config": {
+  "detected": true
+ },
+ "fltrust|s3|honest": {
+  "false_positive": false
+ },
+ "fltrust|s3|E1_omission": {
+  "detected": true
+ },
+ "fltrust|s3|E2_duplicate": {
+  "detected": true
+ },
+ "fltrust|s3|E3_alter_update": {
+  "detected": true
+ },
+ "fltrust|s3|E4_wrong_weight": {
+  "detected": true
+ },
+ "fltrust|s3|E6_alter_witness": {
+  "detected": true
+ },
+ "fltrust|s3|E10_unrelated_model": {
+  "detected": true
+ },
+ "fltrust|s3|E11_withhold_payload": {
+  "detected": true
+ },
+ "fltrust|s3|E15_session_replay": {
+  "detected": true
+ },
+ "fltrust|s3|E9_wrong_config": {
+  "detected": true
+ },
+ "fltrust|s4|honest": {
+  "false_positive": false
+ },
+ "fltrust|s4|E1_omission": {
+  "detected": true
+ },
+ "fltrust|s4|E2_duplicate": {
+  "detected": true
+ },
+ "fltrust|s4|E3_alter_update": {
+  "detected": true
+ },
+ "fltrust|s4|E4_wrong_weight": {
+  "detected": true
+ },
+ "fltrust|s4|E6_alter_witness": {
+  "detected": true
+ },
+ "fltrust|s4|E10_unrelated_model": {
+  "detected": true
+ },
+ "fltrust|s4|E11_withhold_payload": {
+  "detected": true
+ },
+ "fltrust|s4|E15_session_replay": {
+  "detected": true
+ },
+ "fltrust|s4|E9_wrong_config": {
+  "detected": true
+ },
+ "fltrust|s5|honest": {
+  "false_positive": false
+ },
+ "fltrust|s5|E1_omission": {
+  "detected": true
+ },
+ "fltrust|s5|E2_duplicate": {
+  "detected": true
+ },
+ "fltrust|s5|E3_alter_update": {
+  "detected": true
+ },
+ "fltrust|s5|E4_wrong_weight": {
+  "detected": true
+ },
+ "fltrust|s5|E6_alter_witness": {
+  "detected": true
+ },
+ "fltrust|s5|E10_unrelated_model": {
+  "detected": true
+ },
+ "fltrust|s5|E11_withhold_payload": {
+  "detected": true
+ },
+ "fltrust|s5|E15_session_replay": {
+  "detected": true
+ },
+ "fltrust|s5|E9_wrong_config": {
+  "detected": true
+ },
+ "fltrust|s6|honest": {
+  "false_positive": false
+ },
+ "fltrust|s6|E1_omission": {
+  "detected": true
+ },
+ "fltrust|s6|E2_duplicate": {
+  "detected": true
+ },
+ "fltrust|s6|E3_alter_update": {
+  "detected": true
+ },
+ "fltrust|s6|E4_wrong_weight": {
+  "detected": true
+ },
+ "fltrust|s6|E6_alter_witness": {
+  "detected": true
+ },
+ "fltrust|s6|E10_unrelated_model": {
+  "detected": true
+ },
+ "fltrust|s6|E11_withhold_payload": {
+  "detected": true
+ },
+ "fltrust|s6|E15_session_replay": {
+  "detected": true
+ },
+ "fltrust|s6|E9_wrong_config": {
+  "detected": true
+ },
+ "fltrust|s7|honest": {
+  "false_positive": false
+ },
+ "fltrust|s7|E1_omission": {
+  "detected": true
+ },
+ "fltrust|s7|E2_duplicate": {
+  "detected": true
+ },
+ "fltrust|s7|E3_alter_update": {
+  "detected": true
+ },
+ "fltrust|s7|E4_wrong_weight": {
+  "detected": true
+ },
+ "fltrust|s7|E6_alter_witness": {
+  "detected": true
+ },
+ "fltrust|s7|E10_unrelated_model": {
+  "detected": true
+ },
+ "fltrust|s7|E11_withhold_payload": {
+  "detected": true
+ },
+ "fltrust|s7|E15_session_replay": {
+  "detected": true
+ },
+ "fltrust|s7|E9_wrong_config": {
+  "detected": true
+ },
+ "fltrust|s8|honest": {
+  "false_positive": false
+ },
+ "fltrust|s8|E1_omission": {
+  "detected": true
+ },
+ "fltrust|s8|E2_duplicate": {
+  "detected": true
+ },
+ "fltrust|s8|E3_alter_update": {
+  "detected": true
+ },
+ "fltrust|s8|E4_wrong_weight": {
+  "detected": true
+ },
+ "fltrust|s8|E6_alter_witness": {
+  "detected": true
+ },
+ "fltrust|s8|E10_unrelated_model": {
+  "detected": true
+ },
+ "fltrust|s8|E11_withhold_payload": {
+  "detected": true
+ },
+ "fltrust|s8|E15_session_replay": {
+  "detected": true
+ },
+ "fltrust|s8|E9_wrong_config": {
+  "detected": true
+ },
+ "fltrust|s9|honest": {
+  "false_positive": false
+ },
+ "fltrust|s9|E1_omission": {
+  "detected": true
+ },
+ "fltrust|s9|E2_duplicate": {
+  "detected": true
+ },
+ "fltrust|s9|E3_alter_update": {
+  "detected": true
+ },
+ "fltrust|s9|E4_wrong_weight": {
+  "detected": true
+ },
+ "fltrust|s9|E6_alter_witness": {
+  "detected": true
+ },
+ "fltrust|s9|E10_unrelated_model": {
+  "detected": true
+ },
+ "fltrust|s9|E11_withhold_payload": {
+  "detected": true
+ },
+ "fltrust|s9|E15_session_replay": {
+  "detected": true
+ },
+ "fltrust|s9|E9_wrong_config": {
+  "detected": true
+ },
+ "rfa|s0|honest": {
+  "false_positive": false
+ },
+ "rfa|s0|E1_omission": {
+  "detected": true
+ },
+ "rfa|s0|E2_duplicate": {
+  "detected": true
+ },
+ "rfa|s0|E3_alter_update": {
+  "detected": true
+ },
+ "rfa|s0|E4_wrong_weight": {
+  "detected": true
+ },
+ "rfa|s0|E6_alter_witness": {
+  "detected": true
+ },
+ "rfa|s0|E10_unrelated_model": {
+  "detected": true
+ },
+ "rfa|s0|E11_withhold_payload": {
+  "detected": true
+ },
+ "rfa|s0|E15_session_replay": {
+  "detected": true
+ },
+ "rfa|s0|E9_wrong_config": {
+  "detected": true
+ },
+ "rfa|s1|honest": {
+  "false_positive": false
+ },
+ "rfa|s1|E1_omission": {
+  "detected": true
+ },
+ "rfa|s1|E2_duplicate": {
+  "detected": true
+ },
+ "rfa|s1|E3_alter_update": {
+  "detected": true
+ },
+ "rfa|s1|E4_wrong_weight": {
+  "detected": true
+ },
+ "rfa|s1|E6_alter_witness": {
+  "detected": true
+ },
+ "rfa|s1|E10_unrelated_model": {
+  "detected": true
+ },
+ "rfa|s1|E11_withhold_payload": {
+  "detected": true
+ },
+ "rfa|s1|E15_session_replay": {
+  "detected": true
+ },
+ "rfa|s1|E9_wrong_config": {
+  "detected": true
+ },
+ "rfa|s2|honest": {
+  "false_positive": false
+ },
+ "rfa|s2|E1_omission": {
+  "detected": true
+ },
+ "rfa|s2|E2_duplicate": {
+  "detected": true
+ },
+ "rfa|s2|E3_alter_update": {
+  "detected": true
+ },
+ "rfa|s2|E4_wrong_weight": {
+  "detected": true
+ },
+ "rfa|s2|E6_alter_witness": {
+  "detected": true
+ },
+ "rfa|s2|E10_unrelated_model": {
+  "detected": true
+ },
+ "rfa|s2|E11_withhold_payload": {
+  "detected": true
+ },
+ "rfa|s2|E15_session_replay": {
+  "detected": true
+ },
+ "rfa|s2|E9_wrong_config": {
+  "detected": true
+ },
+ "rfa|s3|honest": {
+  "false_positive": false
+ },
+ "rfa|s3|E1_omission": {
+  "detected": true
+ },
+ "rfa|s3|E2_duplicate": {
+  "detected": true
+ },
+ "rfa|s3|E3_alter_update": {
+  "detected": true
+ },
+ "rfa|s3|E4_wrong_weight": {
+  "detected": true
+ },
+ "rfa|s3|E6_alter_witness": {
+  "detected": true
+ },
+ "rfa|s3|E10_unrelated_model": {
+  "detected": true
+ },
+ "rfa|s3|E11_withhold_payload": {
+  "detected": true
+ },
+ "rfa|s3|E15_session_replay": {
+  "detected": true
+ },
+ "rfa|s3|E9_wrong_config": {
+  "detected": true
+ },
+ "rfa|s4|honest": {
+  "false_positive": false
+ },
+ "rfa|s4|E1_omission": {
+  "detected": true
+ },
+ "rfa|s4|E2_duplicate": {
+  "detected": true
+ },
+ "rfa|s4|E3_alter_update": {
+  "detected": true
+ },
+ "rfa|s4|E4_wrong_weight": {
+  "detected": true
+ },
+ "rfa|s4|E6_alter_witness": {
+  "detected": true
+ },
+ "rfa|s4|E10_unrelated_model": {
+  "detected": true
+ },
+ "rfa|s4|E11_withhold_payload": {
+  "detected": true
+ },
+ "rfa|s4|E15_session_replay": {
+  "detected": true
+ },
+ "rfa|s4|E9_wrong_config": {
+  "detected": true
+ },
+ "rfa|s5|honest": {
+  "false_positive": false
+ },
+ "rfa|s5|E1_omission": {
+  "detected": true
+ },
+ "rfa|s5|E2_duplicate": {
+  "detected": true
+ },
+ "rfa|s5|E3_alter_update": {
+  "detected": true
+ },
+ "rfa|s5|E4_wrong_weight": {
+  "detected": true
+ },
+ "rfa|s5|E6_alter_witness": {
+  "detected": true
+ },
+ "rfa|s5|E10_unrelated_model": {
+  "detected": true
+ },
+ "rfa|s5|E11_withhold_payload": {
+  "detected": true
+ },
+ "rfa|s5|E15_session_replay": {
+  "detected": true
+ },
+ "rfa|s5|E9_wrong_config": {
+  "detected": true
+ },
+ "rfa|s6|honest": {
+  "false_positive": false
+ },
+ "rfa|s6|E1_omission": {
+  "detected": true
+ },
+ "rfa|s6|E2_duplicate": {
+  "detected": true
+ },
+ "rfa|s6|E3_alter_update": {
+  "detected": true
+ },
+ "rfa|s6|E4_wrong_weight": {
+  "detected": true
+ },
+ "rfa|s6|E6_alter_witness": {
+  "detected": true
+ },
+ "rfa|s6|E10_unrelated_model": {
+  "detected": true
+ },
+ "rfa|s6|E11_withhold_payload": {
+  "detected": true
+ },
+ "rfa|s6|E15_session_replay": {
+  "detected": true
+ },
+ "rfa|s6|E9_wrong_config": {
+  "detected": true
+ },
+ "rfa|s7|honest": {
+  "false_positive": false
+ },
+ "rfa|s7|E1_omission": {
+  "detected": true
+ },
+ "rfa|s7|E2_duplicate": {
+  "detected": true
+ },
+ "rfa|s7|E3_alter_update": {
+  "detected": true
+ },
+ "rfa|s7|E4_wrong_weight": {
+  "detected": true
+ },
+ "rfa|s7|E6_alter_witness": {
+  "detected": true
+ },
+ "rfa|s7|E10_unrelated_model": {
+  "detected": true
+ },
+ "rfa|s7|E11_withhold_payload": {
+  "detected": true
+ },
+ "rfa|s7|E15_session_replay": {
+  "detected": true
+ },
+ "rfa|s7|E9_wrong_config": {
+  "detected": true
+ },
+ "rfa|s8|honest": {
+  "false_positive": false
+ },
+ "rfa|s8|E1_omission": {
+  "detected": true
+ },
+ "rfa|s8|E2_duplicate": {
+  "detected": true
+ },
+ "rfa|s8|E3_alter_update": {
+  "detected": true
+ },
+ "rfa|s8|E4_wrong_weight": {
+  "detected": true
+ },
+ "rfa|s8|E6_alter_witness": {
+  "detected": true
+ },
+ "rfa|s8|E10_unrelated_model": {
+  "detected": true
+ },
+ "rfa|s8|E11_withhold_payload": {
+  "detected": true
+ },
+ "rfa|s8|E15_session_replay": {
+  "detected": true
+ },
+ "rfa|s8|E9_wrong_config": {
+  "detected": true
+ },
+ "rfa|s9|honest": {
+  "false_positive": false
+ },
+ "rfa|s9|E1_omission": {
+  "detected": true
+ },
+ "rfa|s9|E2_duplicate": {
+  "detected": true
+ },
+ "rfa|s9|E3_alter_update": {
+  "detected": true
+ },
+ "rfa|s9|E4_wrong_weight": {
+  "detected": true
+ },
+ "rfa|s9|E6_alter_witness": {
+  "detected": true
+ },
+ "rfa|s9|E10_unrelated_model": {
+  "detected": true
+ },
+ "rfa|s9|E11_withhold_payload": {
+  "detected": true
+ },
+ "rfa|s9|E15_session_replay": {
+  "detected": true
+ },
+ "rfa|s9|E9_wrong_config": {
+  "detected": true
+ },
+ "median|s0|honest": {
+  "false_positive": false
+ },
+ "median|s0|E1_omission": {
+  "detected": true
+ },
+ "median|s0|E2_duplicate": {
+  "detected": true
+ },
+ "median|s0|E3_alter_update": {
+  "detected": true
+ },
+ "median|s0|E4_wrong_weight": {
+  "detected": true
+ },
+ "median|s0|E6_alter_witness": {
+  "detected": true
+ },
+ "median|s0|E10_unrelated_model": {
+  "detected": true
+ },
+ "median|s0|E11_withhold_payload": {
+  "detected": true
+ },
+ "median|s0|E15_session_replay": {
+  "detected": true
+ },
+ "median|s1|honest": {
+  "false_positive": false
+ },
+ "median|s1|E1_omission": {
+  "detected": true
+ },
+ "median|s1|E2_duplicate": {
+  "detected": true
+ },
+ "median|s1|E3_alter_update": {
+  "detected": true
+ },
+ "median|s1|E4_wrong_weight": {
+  "detected": true
+ },
+ "median|s1|E6_alter_witness": {
+  "detected": true
+ },
+ "median|s1|E10_unrelated_model": {
+  "detected": true
+ },
+ "median|s1|E11_withhold_payload": {
+  "detected": true
+ },
+ "median|s1|E15_session_replay": {
+  "detected": true
+ },
+ "median|s2|honest": {
+  "false_positive": false
+ },
+ "median|s2|E1_omission": {
+  "detected": true
+ },
+ "median|s2|E2_duplicate": {
+  "detected": true
+ },
+ "median|s2|E3_alter_update": {
+  "detected": true
+ },
+ "median|s2|E4_wrong_weight": {
+  "detected": true
+ },
+ "median|s2|E6_alter_witness": {
+  "detected": true
+ },
+ "median|s2|E10_unrelated_model": {
+  "detected": true
+ },
+ "median|s2|E11_withhold_payload": {
+  "detected": true
+ },
+ "median|s2|E15_session_replay": {
+  "detected": true
+ },
+ "median|s3|honest": {
+  "false_positive": false
+ },
+ "median|s3|E1_omission": {
+  "detected": true
+ },
+ "median|s3|E2_duplicate": {
+  "detected": true
+ },
+ "median|s3|E3_alter_update": {
+  "detected": true
+ },
+ "median|s3|E4_wrong_weight": {
+  "detected": true
+ },
+ "median|s3|E6_alter_witness": {
+  "detected": true
+ },
+ "median|s3|E10_unrelated_model": {
+  "detected": true
+ },
+ "median|s3|E11_withhold_payload": {
+  "detected": true
+ },
+ "median|s3|E15_session_replay": {
+  "detected": true
+ },
+ "median|s4|honest": {
+  "false_positive": false
+ },
+ "median|s4|E1_omission": {
+  "detected": true
+ },
+ "median|s4|E2_duplicate": {
+  "detected": true
+ },
+ "median|s4|E3_alter_update": {
+  "detected": true
+ },
+ "median|s4|E4_wrong_weight": {
+  "detected": true
+ },
+ "median|s4|E6_alter_witness": {
+  "detected": true
+ },
+ "median|s4|E10_unrelated_model": {
+  "detected": true
+ },
+ "median|s4|E11_withhold_payload": {
+  "detected": true
+ },
+ "median|s4|E15_session_replay": {
+  "detected": true
+ },
+ "median|s5|honest": {
+  "false_positive": false
+ },
+ "median|s5|E1_omission": {
+  "detected": true
+ },
+ "median|s5|E2_duplicate": {
+  "detected": true
+ },
+ "median|s5|E3_alter_update": {
+  "detected": true
+ },
+ "median|s5|E4_wrong_weight": {
+  "detected": true
+ },
+ "median|s5|E6_alter_witness": {
+  "detected": true
+ },
+ "median|s5|E10_unrelated_model": {
+  "detected": true
+ },
+ "median|s5|E11_withhold_payload": {
+  "detected": true
+ },
+ "median|s5|E15_session_replay": {
+  "detected": true
+ },
+ "median|s6|honest": {
+  "false_positive": false
+ },
+ "median|s6|E1_omission": {
+  "detected": true
+ },
+ "median|s6|E2_duplicate": {
+  "detected": true
+ },
+ "median|s6|E3_alter_update": {
+  "detected": true
+ },
+ "median|s6|E4_wrong_weight": {
+  "detected": true
+ },
+ "median|s6|E6_alter_witness": {
+  "detected": true
+ },
+ "median|s6|E10_unrelated_model": {
+  "detected": true
+ },
+ "median|s6|E11_withhold_payload": {
+  "detected": true
+ },
+ "median|s6|E15_session_replay": {
+  "detected": true
+ },
+ "median|s7|honest": {
+  "false_positive": false
+ },
+ "median|s7|E1_omission": {
+  "detected": true
+ },
+ "median|s7|E2_duplicate": {
+  "detected": true
+ },
+ "median|s7|E3_alter_update": {
+  "detected": true
+ },
+ "median|s7|E4_wrong_weight": {
+  "detected": true
+ },
+ "median|s7|E6_alter_witness": {
+  "detected": true
+ },
+ "median|s7|E10_unrelated_model": {
+  "detected": true
+ },
+ "median|s7|E11_withhold_payload": {
+  "detected": true
+ },
+ "median|s7|E15_session_replay": {
+  "detected": true
+ },
+ "median|s8|honest": {
+  "false_positive": false
+ },
+ "median|s8|E1_omission": {
+  "detected": true
+ },
+ "median|s8|E2_duplicate": {
+  "detected": true
+ },
+ "median|s8|E3_alter_update": {
+  "detected": true
+ },
+ "median|s8|E4_wrong_weight": {
+  "detected": true
+ },
+ "median|s8|E6_alter_witness": {
+  "detected": true
+ },
+ "median|s8|E10_unrelated_model": {
+  "detected": true
+ },
+ "median|s8|E11_withhold_payload": {
+  "detected": true
+ },
+ "median|s8|E15_session_replay": {
+  "detected": true
+ },
+ "median|s9|honest": {
+  "false_positive": false
+ },
+ "median|s9|E1_omission": {
+  "detected": true
+ },
+ "median|s9|E2_duplicate": {
+  "detected": true
+ },
+ "median|s9|E3_alter_update": {
+  "detected": true
+ },
+ "median|s9|E4_wrong_weight": {
+  "detected": true
+ },
+ "median|s9|E6_alter_witness": {
+  "detected": true
+ },
+ "median|s9|E10_unrelated_model": {
+  "detected": true
+ },
+ "median|s9|E11_withhold_payload": {
+  "detected": true
+ },
+ "median|s9|E15_session_replay": {
+  "detected": true
+ }
+}

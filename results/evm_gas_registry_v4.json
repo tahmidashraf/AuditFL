@@ -1,0 +1,19 @@
+{
+  "compiler": "solc 0.8.24",
+  "gas": {
+    "deploy": 1814702,
+    "createSession": 188190,
+    "commitRound_steady": 129986,
+    "challenge": 173709
+  },
+  "security_checks": {
+    "attempt0_preserved_invalidated": true,
+    "attempt_count_is_2": true,
+    "attempt1_committed": true,
+    "canonical_attempt_is_1": true,
+    "both_attempts_on_chain": true,
+    "unauthorized_commit_reverts": true,
+    "out_of_order_reverts": true
+  },
+  "note": "attempt-indexed history: invalidated + corrected attempts both on-chain; one canonical finalized attempt"
+}

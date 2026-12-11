@@ -1,0 +1,75 @@
+{
+  "metric": "exact feature-vector equality after 4-dp rounding; the increase after ablation is a dimensionality artifact (fewer columns -> more identical vectors), not new leakage; grouped/device/chronological splits infeasible (identifiers dropped in base preprocessing)",
+  "rows": [
+    {
+      "task": "binary",
+      "split": "original",
+      "overlap": 1308,
+      "overlap_frac": 0.02763049494074653,
+      "stump_f1": 1.0,
+      "logistic_f1": 1.0,
+      "centralized_mlp_f1": 1.0,
+      "random_label_f1": 0.916566537356815,
+      "majority_f1": 0.9165789353229277
+    },
+    {
+      "task": "binary",
+      "split": "dedup+ablated",
+      "overlap": 5558,
+      "overlap_frac": 0.11801677460452277,
+      "dups_removed": 814,
+      "stump_f1": 1.0,
+      "logistic_f1": 1.0,
+      "centralized_mlp_f1": 1.0,
+      "random_label_f1": 0.9161104718066744,
+      "majority_f1": 0.9161104718066744
+    },
+    {
+      "task": "binary",
+      "split": "zero-overlap",
+      "overlap": 0,
+      "test_rows_dropped": 6936,
+      "test_n": 40159,
+      "stump_f1": 1.0,
+      "logistic_f1": 1.0,
+      "centralized_mlp_f1": 1.0,
+      "random_label_f1": 0.9123286929202101,
+      "majority_f1": 0.9123286929202101
+    },
+    {
+      "task": "multiclass",
+      "split": "original",
+      "overlap": 1322,
+      "overlap_frac": 0.02792918409599865,
+      "stump_f1": 0.07972878606987588,
+      "logistic_f1": 0.7331511382536097,
+      "centralized_mlp_f1": 0.7456309277224443,
+      "random_label_f1": 0.0176309963099631,
+      "majority_f1": 0.017794376098418278
+    },
+    {
+      "task": "multiclass",
+      "split": "dedup+ablated",
+      "overlap": 5579,
+      "overlap_frac": 0.11847526014015715,
+      "dups_removed": 814,
+      "stump_f1": 0.07980097699457141,
+      "logistic_f1": 0.6847288940524884,
+      "centralized_mlp_f1": 0.7032651919213645,
+      "random_label_f1": 0.01788103039897893,
+      "majority_f1": 0.0178742184626701
+    },
+    {
+      "task": "multiclass",
+      "split": "zero-overlap",
+      "overlap": 0,
+      "test_rows_dropped": 6985,
+      "test_n": 40105,
+      "stump_f1": 0.08015137349183028,
+      "logistic_f1": 0.6923240453379282,
+      "centralized_mlp_f1": 0.7179229623267164,
+      "random_label_f1": 0.018488514515331886,
+      "majority_f1": 0.01848757543867185
+    }
+  ]
+}

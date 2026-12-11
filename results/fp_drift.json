@@ -1,0 +1,25 @@
+{
+ "rounds": 30,
+ "seeds": 3,
+ "attack": "minmax",
+ "per_rule": {
+  "FedAvg": {
+   "final_drift_norm_mean": 0.006294028212626775,
+   "final_drift_norm_std": 0.00020535208950362132,
+   "cumulative_pathlen_mean": 0.111378250119742,
+   "bias_ratio_mean": 0.8976338080007502
+  },
+  "Multi-Krum": {
+   "final_drift_norm_mean": 0.00824729617064198,
+   "final_drift_norm_std": 0.0010892883144090874,
+   "cumulative_pathlen_mean": 0.14071250836908197,
+   "bias_ratio_mean": 0.9065770973124395
+  },
+  "FLTrust": {
+   "final_drift_norm_mean": 0.005976442247629166,
+   "final_drift_norm_std": 0.00015605821560386277,
+   "cumulative_pathlen_mean": 0.10601747606415302,
+   "bias_ratio_mean": 0.9033743262560661
+  }
+ }
+}

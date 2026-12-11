@@ -1,0 +1,3662 @@
+{
+ "fedavg|s0|honest": {
+  "false_positive": false
+ },
+ "fedavg|s0|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "fedavg|s0|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "fedavg|s0|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "fedavg|s0|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "fedavg|s0|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "fedavg|s0|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "fedavg|s0|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "fedavg|s0|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "fedavg|s0|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:recomputation-failed:KeyError"
+  ]
+ },
+ "fedavg|s1|honest": {
+  "false_positive": false
+ },
+ "fedavg|s1|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "fedavg|s1|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "fedavg|s1|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "fedavg|s1|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "fedavg|s1|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "fedavg|s1|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "fedavg|s1|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "fedavg|s1|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "fedavg|s1|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:recomputation-failed:KeyError"
+  ]
+ },
+ "fedavg|s2|honest": {
+  "false_positive": false
+ },
+ "fedavg|s2|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "fedavg|s2|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "fedavg|s2|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "fedavg|s2|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "fedavg|s2|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "fedavg|s2|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "fedavg|s2|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "fedavg|s2|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "fedavg|s2|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:recomputation-failed:KeyError"
+  ]
+ },
+ "fedavg|s3|honest": {
+  "false_positive": false
+ },
+ "fedavg|s3|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "fedavg|s3|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "fedavg|s3|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "fedavg|s3|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "fedavg|s3|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "fedavg|s3|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "fedavg|s3|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "fedavg|s3|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "fedavg|s3|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:recomputation-failed:KeyError"
+  ]
+ },
+ "fedavg|s4|honest": {
+  "false_positive": false
+ },
+ "fedavg|s4|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "fedavg|s4|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "fedavg|s4|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "fedavg|s4|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "fedavg|s4|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "fedavg|s4|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "fedavg|s4|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "fedavg|s4|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "fedavg|s4|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:recomputation-failed:KeyError"
+  ]
+ },
+ "fedavg|s5|honest": {
+  "false_positive": false
+ },
+ "fedavg|s5|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "fedavg|s5|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "fedavg|s5|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "fedavg|s5|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "fedavg|s5|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "fedavg|s5|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "fedavg|s5|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "fedavg|s5|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "fedavg|s5|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:recomputation-failed:KeyError"
+  ]
+ },
+ "fedavg|s6|honest": {
+  "false_positive": false
+ },
+ "fedavg|s6|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "fedavg|s6|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "fedavg|s6|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "fedavg|s6|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "fedavg|s6|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "fedavg|s6|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "fedavg|s6|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "fedavg|s6|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "fedavg|s6|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:recomputation-failed:KeyError"
+  ]
+ },
+ "fedavg|s7|honest": {
+  "false_positive": false
+ },
+ "fedavg|s7|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "fedavg|s7|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "fedavg|s7|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "fedavg|s7|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "fedavg|s7|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "fedavg|s7|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "fedavg|s7|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "fedavg|s7|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "fedavg|s7|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:recomputation-failed:KeyError"
+  ]
+ },
+ "fedavg|s8|honest": {
+  "false_positive": false
+ },
+ "fedavg|s8|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "fedavg|s8|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "fedavg|s8|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "fedavg|s8|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "fedavg|s8|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "fedavg|s8|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "fedavg|s8|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "fedavg|s8|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "fedavg|s8|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:recomputation-failed:KeyError"
+  ]
+ },
+ "fedavg|s9|honest": {
+  "false_positive": false
+ },
+ "fedavg|s9|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "fedavg|s9|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "fedavg|s9|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "fedavg|s9|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "fedavg|s9|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "fedavg|s9|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "fedavg|s9|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "fedavg|s9|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "fedavg|s9|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:recomputation-failed:KeyError"
+  ]
+ },
+ "multikrum|s0|honest": {
+  "false_positive": false
+ },
+ "multikrum|s0|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "multikrum|s0|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "multikrum|s0|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "multikrum|s0|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "multikrum|s0|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "multikrum|s0|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "multikrum|s0|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "multikrum|s0|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "multikrum|s0|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C7:krum-invalid-config"
+  ]
+ },
+ "multikrum|s0|E5_wrong_selection": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch",
+   "C8:witness-root-mismatch",
+   "C8:aggregate-mismatch"
+  ]
+ },
+ "multikrum|s1|honest": {
+  "false_positive": false
+ },
+ "multikrum|s1|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "multikrum|s1|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "multikrum|s1|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "multikrum|s1|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "multikrum|s1|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "multikrum|s1|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "multikrum|s1|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "multikrum|s1|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "multikrum|s1|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C7:krum-invalid-config"
+  ]
+ },
+ "multikrum|s1|E5_wrong_selection": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch",
+   "C8:witness-root-mismatch",
+   "C8:aggregate-mismatch"
+  ]
+ },
+ "multikrum|s2|honest": {
+  "false_positive": false
+ },
+ "multikrum|s2|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "multikrum|s2|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "multikrum|s2|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "multikrum|s2|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "multikrum|s2|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "multikrum|s2|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "multikrum|s2|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "multikrum|s2|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "multikrum|s2|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C7:krum-invalid-config"
+  ]
+ },
+ "multikrum|s2|E5_wrong_selection": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch",
+   "C8:witness-root-mismatch",
+   "C8:aggregate-mismatch"
+  ]
+ },
+ "multikrum|s3|honest": {
+  "false_positive": false
+ },
+ "multikrum|s3|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "multikrum|s3|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "multikrum|s3|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "multikrum|s3|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "multikrum|s3|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "multikrum|s3|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "multikrum|s3|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "multikrum|s3|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "multikrum|s3|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C7:krum-invalid-config"
+  ]
+ },
+ "multikrum|s3|E5_wrong_selection": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch",
+   "C8:witness-root-mismatch",
+   "C8:aggregate-mismatch"
+  ]
+ },
+ "multikrum|s4|honest": {
+  "false_positive": false
+ },
+ "multikrum|s4|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "multikrum|s4|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "multikrum|s4|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "multikrum|s4|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "multikrum|s4|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "multikrum|s4|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "multikrum|s4|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "multikrum|s4|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "multikrum|s4|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C7:krum-invalid-config"
+  ]
+ },
+ "multikrum|s4|E5_wrong_selection": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch",
+   "C8:witness-root-mismatch",
+   "C8:aggregate-mismatch"
+  ]
+ },
+ "multikrum|s5|honest": {
+  "false_positive": false
+ },
+ "multikrum|s5|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "multikrum|s5|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "multikrum|s5|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "multikrum|s5|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "multikrum|s5|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "multikrum|s5|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "multikrum|s5|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "multikrum|s5|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "multikrum|s5|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C7:krum-invalid-config"
+  ]
+ },
+ "multikrum|s5|E5_wrong_selection": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch",
+   "C8:witness-root-mismatch",
+   "C8:aggregate-mismatch"
+  ]
+ },
+ "multikrum|s6|honest": {
+  "false_positive": false
+ },
+ "multikrum|s6|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "multikrum|s6|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "multikrum|s6|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "multikrum|s6|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "multikrum|s6|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "multikrum|s6|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "multikrum|s6|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "multikrum|s6|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "multikrum|s6|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C7:krum-invalid-config"
+  ]
+ },
+ "multikrum|s6|E5_wrong_selection": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch",
+   "C8:witness-root-mismatch",
+   "C8:aggregate-mismatch"
+  ]
+ },
+ "multikrum|s7|honest": {
+  "false_positive": false
+ },
+ "multikrum|s7|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "multikrum|s7|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "multikrum|s7|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "multikrum|s7|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "multikrum|s7|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "multikrum|s7|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "multikrum|s7|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "multikrum|s7|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "multikrum|s7|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C7:krum-invalid-config"
+  ]
+ },
+ "multikrum|s7|E5_wrong_selection": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch",
+   "C8:witness-root-mismatch",
+   "C8:aggregate-mismatch"
+  ]
+ },
+ "multikrum|s8|honest": {
+  "false_positive": false
+ },
+ "multikrum|s8|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "multikrum|s8|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "multikrum|s8|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "multikrum|s8|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "multikrum|s8|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "multikrum|s8|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "multikrum|s8|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "multikrum|s8|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "multikrum|s8|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C7:krum-invalid-config"
+  ]
+ },
+ "multikrum|s8|E5_wrong_selection": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch",
+   "C8:witness-root-mismatch",
+   "C8:aggregate-mismatch"
+  ]
+ },
+ "multikrum|s9|honest": {
+  "false_positive": false
+ },
+ "multikrum|s9|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "multikrum|s9|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "multikrum|s9|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "multikrum|s9|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "multikrum|s9|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "multikrum|s9|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "multikrum|s9|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "multikrum|s9|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "multikrum|s9|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C7:krum-invalid-config"
+  ]
+ },
+ "multikrum|s9|E5_wrong_selection": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch",
+   "C8:witness-root-mismatch",
+   "C8:aggregate-mismatch"
+  ]
+ },
+ "trimmed_mean|s0|honest": {
+  "false_positive": false
+ },
+ "trimmed_mean|s0|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "trimmed_mean|s0|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "trimmed_mean|s0|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "trimmed_mean|s0|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "trimmed_mean|s0|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "trimmed_mean|s0|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "trimmed_mean|s0|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "trimmed_mean|s0|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "trimmed_mean|s0|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch",
+   "C8:witness-root-mismatch",
+   "C8:aggregate-mismatch"
+  ]
+ },
+ "trimmed_mean|s1|honest": {
+  "false_positive": false
+ },
+ "trimmed_mean|s1|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "trimmed_mean|s1|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "trimmed_mean|s1|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "trimmed_mean|s1|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "trimmed_mean|s1|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "trimmed_mean|s1|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "trimmed_mean|s1|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "trimmed_mean|s1|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "trimmed_mean|s1|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch",
+   "C8:witness-root-mismatch",
+   "C8:aggregate-mismatch"
+  ]
+ },
+ "trimmed_mean|s2|honest": {
+  "false_positive": false
+ },
+ "trimmed_mean|s2|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "trimmed_mean|s2|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "trimmed_mean|s2|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "trimmed_mean|s2|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "trimmed_mean|s2|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "trimmed_mean|s2|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "trimmed_mean|s2|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "trimmed_mean|s2|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "trimmed_mean|s2|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch",
+   "C8:witness-root-mismatch",
+   "C8:aggregate-mismatch"
+  ]
+ },
+ "trimmed_mean|s3|honest": {
+  "false_positive": false
+ },
+ "trimmed_mean|s3|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "trimmed_mean|s3|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "trimmed_mean|s3|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "trimmed_mean|s3|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "trimmed_mean|s3|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "trimmed_mean|s3|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "trimmed_mean|s3|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "trimmed_mean|s3|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "trimmed_mean|s3|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch",
+   "C8:witness-root-mismatch",
+   "C8:aggregate-mismatch"
+  ]
+ },
+ "trimmed_mean|s4|honest": {
+  "false_positive": false
+ },
+ "trimmed_mean|s4|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "trimmed_mean|s4|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "trimmed_mean|s4|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "trimmed_mean|s4|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "trimmed_mean|s4|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "trimmed_mean|s4|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "trimmed_mean|s4|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "trimmed_mean|s4|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "trimmed_mean|s4|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch",
+   "C8:witness-root-mismatch",
+   "C8:aggregate-mismatch"
+  ]
+ },
+ "trimmed_mean|s5|honest": {
+  "false_positive": false
+ },
+ "trimmed_mean|s5|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "trimmed_mean|s5|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "trimmed_mean|s5|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "trimmed_mean|s5|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "trimmed_mean|s5|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "trimmed_mean|s5|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "trimmed_mean|s5|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "trimmed_mean|s5|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "trimmed_mean|s5|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch",
+   "C8:witness-root-mismatch",
+   "C8:aggregate-mismatch"
+  ]
+ },
+ "trimmed_mean|s6|honest": {
+  "false_positive": false
+ },
+ "trimmed_mean|s6|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "trimmed_mean|s6|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "trimmed_mean|s6|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "trimmed_mean|s6|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "trimmed_mean|s6|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "trimmed_mean|s6|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "trimmed_mean|s6|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "trimmed_mean|s6|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "trimmed_mean|s6|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch",
+   "C8:witness-root-mismatch",
+   "C8:aggregate-mismatch"
+  ]
+ },
+ "trimmed_mean|s7|honest": {
+  "false_positive": false
+ },
+ "trimmed_mean|s7|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "trimmed_mean|s7|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "trimmed_mean|s7|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "trimmed_mean|s7|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "trimmed_mean|s7|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "trimmed_mean|s7|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "trimmed_mean|s7|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "trimmed_mean|s7|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "trimmed_mean|s7|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch",
+   "C8:witness-root-mismatch",
+   "C8:aggregate-mismatch"
+  ]
+ },
+ "trimmed_mean|s8|honest": {
+  "false_positive": false
+ },
+ "trimmed_mean|s8|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "trimmed_mean|s8|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "trimmed_mean|s8|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "trimmed_mean|s8|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "trimmed_mean|s8|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "trimmed_mean|s8|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "trimmed_mean|s8|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "trimmed_mean|s8|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "trimmed_mean|s8|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch",
+   "C8:witness-root-mismatch",
+   "C8:aggregate-mismatch"
+  ]
+ },
+ "trimmed_mean|s9|honest": {
+  "false_positive": false
+ },
+ "trimmed_mean|s9|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "trimmed_mean|s9|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "trimmed_mean|s9|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "trimmed_mean|s9|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "trimmed_mean|s9|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "trimmed_mean|s9|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "trimmed_mean|s9|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "trimmed_mean|s9|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "trimmed_mean|s9|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch",
+   "C8:witness-root-mismatch",
+   "C8:aggregate-mismatch"
+  ]
+ },
+ "fltrust|s0|honest": {
+  "false_positive": false
+ },
+ "fltrust|s0|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "fltrust|s0|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "fltrust|s0|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "fltrust|s0|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "fltrust|s0|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "fltrust|s0|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "fltrust|s0|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "fltrust|s0|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "fltrust|s0|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:recomputation-failed:KeyError"
+  ]
+ },
+ "fltrust|s1|honest": {
+  "false_positive": false
+ },
+ "fltrust|s1|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "fltrust|s1|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "fltrust|s1|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "fltrust|s1|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "fltrust|s1|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "fltrust|s1|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "fltrust|s1|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "fltrust|s1|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "fltrust|s1|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:recomputation-failed:KeyError"
+  ]
+ },
+ "fltrust|s2|honest": {
+  "false_positive": false
+ },
+ "fltrust|s2|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "fltrust|s2|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "fltrust|s2|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "fltrust|s2|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "fltrust|s2|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "fltrust|s2|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "fltrust|s2|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "fltrust|s2|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "fltrust|s2|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:recomputation-failed:KeyError"
+  ]
+ },
+ "fltrust|s3|honest": {
+  "false_positive": false
+ },
+ "fltrust|s3|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "fltrust|s3|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "fltrust|s3|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "fltrust|s3|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "fltrust|s3|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "fltrust|s3|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "fltrust|s3|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "fltrust|s3|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "fltrust|s3|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:recomputation-failed:KeyError"
+  ]
+ },
+ "fltrust|s4|honest": {
+  "false_positive": false
+ },
+ "fltrust|s4|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "fltrust|s4|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "fltrust|s4|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "fltrust|s4|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "fltrust|s4|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "fltrust|s4|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "fltrust|s4|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "fltrust|s4|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "fltrust|s4|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:recomputation-failed:KeyError"
+  ]
+ },
+ "fltrust|s5|honest": {
+  "false_positive": false
+ },
+ "fltrust|s5|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "fltrust|s5|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "fltrust|s5|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "fltrust|s5|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "fltrust|s5|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "fltrust|s5|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "fltrust|s5|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "fltrust|s5|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "fltrust|s5|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:recomputation-failed:KeyError"
+  ]
+ },
+ "fltrust|s6|honest": {
+  "false_positive": false
+ },
+ "fltrust|s6|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "fltrust|s6|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "fltrust|s6|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "fltrust|s6|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "fltrust|s6|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "fltrust|s6|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "fltrust|s6|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "fltrust|s6|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "fltrust|s6|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:recomputation-failed:KeyError"
+  ]
+ },
+ "fltrust|s7|honest": {
+  "false_positive": false
+ },
+ "fltrust|s7|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "fltrust|s7|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "fltrust|s7|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "fltrust|s7|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "fltrust|s7|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "fltrust|s7|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "fltrust|s7|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "fltrust|s7|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "fltrust|s7|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:recomputation-failed:KeyError"
+  ]
+ },
+ "fltrust|s8|honest": {
+  "false_positive": false
+ },
+ "fltrust|s8|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "fltrust|s8|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "fltrust|s8|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "fltrust|s8|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "fltrust|s8|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "fltrust|s8|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "fltrust|s8|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "fltrust|s8|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "fltrust|s8|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:recomputation-failed:KeyError"
+  ]
+ },
+ "fltrust|s9|honest": {
+  "false_positive": false
+ },
+ "fltrust|s9|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "fltrust|s9|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "fltrust|s9|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "fltrust|s9|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "fltrust|s9|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "fltrust|s9|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "fltrust|s9|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "fltrust|s9|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "fltrust|s9|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:recomputation-failed:KeyError"
+  ]
+ },
+ "rfa|s0|honest": {
+  "false_positive": false
+ },
+ "rfa|s0|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "rfa|s0|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "rfa|s0|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "rfa|s0|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "rfa|s0|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "rfa|s0|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "rfa|s0|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "rfa|s0|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "rfa|s0|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch",
+   "C8:witness-root-mismatch",
+   "C8:aggregate-mismatch"
+  ]
+ },
+ "rfa|s1|honest": {
+  "false_positive": false
+ },
+ "rfa|s1|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "rfa|s1|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "rfa|s1|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "rfa|s1|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "rfa|s1|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "rfa|s1|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "rfa|s1|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "rfa|s1|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "rfa|s1|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch",
+   "C8:witness-root-mismatch",
+   "C8:aggregate-mismatch"
+  ]
+ },
+ "rfa|s2|honest": {
+  "false_positive": false
+ },
+ "rfa|s2|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "rfa|s2|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "rfa|s2|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "rfa|s2|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "rfa|s2|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "rfa|s2|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "rfa|s2|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "rfa|s2|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "rfa|s2|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch",
+   "C8:witness-root-mismatch",
+   "C8:aggregate-mismatch"
+  ]
+ },
+ "rfa|s3|honest": {
+  "false_positive": false
+ },
+ "rfa|s3|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "rfa|s3|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "rfa|s3|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "rfa|s3|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "rfa|s3|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "rfa|s3|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "rfa|s3|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "rfa|s3|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "rfa|s3|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch",
+   "C8:witness-root-mismatch",
+   "C8:aggregate-mismatch"
+  ]
+ },
+ "rfa|s4|honest": {
+  "false_positive": false
+ },
+ "rfa|s4|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "rfa|s4|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "rfa|s4|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "rfa|s4|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "rfa|s4|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "rfa|s4|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "rfa|s4|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "rfa|s4|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "rfa|s4|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch",
+   "C8:witness-root-mismatch",
+   "C8:aggregate-mismatch"
+  ]
+ },
+ "rfa|s5|honest": {
+  "false_positive": false
+ },
+ "rfa|s5|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "rfa|s5|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "rfa|s5|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "rfa|s5|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "rfa|s5|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "rfa|s5|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "rfa|s5|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "rfa|s5|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "rfa|s5|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch",
+   "C8:witness-root-mismatch",
+   "C8:aggregate-mismatch"
+  ]
+ },
+ "rfa|s6|honest": {
+  "false_positive": false
+ },
+ "rfa|s6|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "rfa|s6|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "rfa|s6|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "rfa|s6|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "rfa|s6|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "rfa|s6|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "rfa|s6|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "rfa|s6|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "rfa|s6|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch",
+   "C8:witness-root-mismatch",
+   "C8:aggregate-mismatch"
+  ]
+ },
+ "rfa|s7|honest": {
+  "false_positive": false
+ },
+ "rfa|s7|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "rfa|s7|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "rfa|s7|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "rfa|s7|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "rfa|s7|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "rfa|s7|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "rfa|s7|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "rfa|s7|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "rfa|s7|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch",
+   "C8:witness-root-mismatch",
+   "C8:aggregate-mismatch"
+  ]
+ },
+ "rfa|s8|honest": {
+  "false_positive": false
+ },
+ "rfa|s8|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "rfa|s8|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "rfa|s8|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "rfa|s8|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "rfa|s8|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "rfa|s8|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "rfa|s8|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "rfa|s8|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "rfa|s8|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch",
+   "C8:witness-root-mismatch",
+   "C8:aggregate-mismatch"
+  ]
+ },
+ "rfa|s9|honest": {
+  "false_positive": false
+ },
+ "rfa|s9|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "rfa|s9|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "rfa|s9|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "rfa|s9|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "rfa|s9|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "rfa|s9|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "rfa|s9|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "rfa|s9|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "rfa|s9|E9_wrong_config": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch",
+   "C8:witness-root-mismatch",
+   "C8:aggregate-mismatch"
+  ]
+ },
+ "median|s0|honest": {
+  "false_positive": false
+ },
+ "median|s0|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "median|s0|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "median|s0|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "median|s0|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "median|s0|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "median|s0|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "median|s0|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "median|s0|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "median|s1|honest": {
+  "false_positive": false
+ },
+ "median|s1|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "median|s1|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "median|s1|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "median|s1|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "median|s1|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "median|s1|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "median|s1|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "median|s1|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "median|s2|honest": {
+  "false_positive": false
+ },
+ "median|s2|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "median|s2|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "median|s2|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "median|s2|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "median|s2|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "median|s2|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "median|s2|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "median|s2|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "median|s3|honest": {
+  "false_positive": false
+ },
+ "median|s3|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "median|s3|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "median|s3|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "median|s3|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "median|s3|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "median|s3|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "median|s3|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "median|s3|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "median|s4|honest": {
+  "false_positive": false
+ },
+ "median|s4|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "median|s4|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "median|s4|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "median|s4|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "median|s4|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "median|s4|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "median|s4|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "median|s4|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "median|s5|honest": {
+  "false_positive": false
+ },
+ "median|s5|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "median|s5|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "median|s5|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "median|s5|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "median|s5|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "median|s5|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "median|s5|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "median|s5|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "median|s6|honest": {
+  "false_positive": false
+ },
+ "median|s6|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "median|s6|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "median|s6|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "median|s6|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "median|s6|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "median|s6|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "median|s6|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "median|s6|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "median|s7|honest": {
+  "false_positive": false
+ },
+ "median|s7|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "median|s7|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "median|s7|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "median|s7|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "median|s7|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "median|s7|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "median|s7|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "median|s7|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "median|s8|honest": {
+  "false_positive": false
+ },
+ "median|s8|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "median|s8|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "median|s8|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "median|s8|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "median|s8|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "median|s8|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "median|s8|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "median|s8|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ },
+ "median|s9|honest": {
+  "false_positive": false
+ },
+ "median|s9|E1_omission": {
+  "detected": true,
+  "findings": [
+   "C10:omission-proven:0"
+  ]
+ },
+ "median|s9|E2_duplicate": {
+  "detected": true,
+  "findings": [
+   "C4:duplicate-or-unordered-client-ids"
+  ]
+ },
+ "median|s9|E3_alter_update": {
+  "detected": true,
+  "findings": [
+   "C4:bad-signature:0",
+   "C10:omission-proven:0"
+  ]
+ },
+ "median|s9|E4_wrong_weight": {
+  "detected": true,
+  "findings": [
+   "C8:decision-root-mismatch"
+  ]
+ },
+ "median|s9|E6_alter_witness": {
+  "detected": true,
+  "findings": [
+   "C8:witness-root-mismatch"
+  ]
+ },
+ "median|s9|E10_unrelated_model": {
+  "detected": true,
+  "findings": [
+   "C9:model-transition-mismatch"
+  ]
+ },
+ "median|s9|E11_withhold_payload": {
+  "detected": true,
+  "findings": [
+   "C6:update-payload-missing:0"
+  ]
+ },
+ "median|s9|E15_session_replay": {
+  "detected": true,
+  "findings": [
+   "C1:commitment-mismatch",
+   "C4:bad-signature:0",
+   "C4:bad-signature:1"
+  ]
+ }
+}

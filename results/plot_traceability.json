@@ -1,0 +1,92 @@
+[
+  {
+    "figure": "plot13_toniot_convergence",
+    "raw_input": "toniot_convergence.json",
+    "script": "make_plots.py:plot13",
+    "output": "paper/plots/plot13_toniot_convergence.pdf"
+  },
+  {
+    "figure": "plot01_audit_taxonomy",
+    "raw_input": "detection.json, edge_detection.json, toniot_detection.json",
+    "script": "make_plots.py:plot1",
+    "output": "paper/plots/plot01_audit_taxonomy.pdf"
+  },
+  {
+    "figure": "plot02_runtime_breakdown",
+    "raw_input": "overhead_breakdown.json",
+    "script": "make_plots.py:plot2",
+    "output": "paper/plots/plot02_runtime_breakdown.pdf"
+  },
+  {
+    "figure": "plot02b_runtime_vs_K",
+    "raw_input": "overhead_breakdown.json",
+    "script": "make_plots.py:plot2b",
+    "output": "paper/plots/plot02b_runtime_vs_K.pdf"
+  },
+  {
+    "figure": "plot03_quant_vs_audit",
+    "raw_input": "overhead_breakdown.json",
+    "script": "make_plots.py:plot3",
+    "output": "paper/plots/plot03_quant_vs_audit.pdf"
+  },
+  {
+    "figure": "plot04_storage_scaling",
+    "raw_input": "storage_breakdown.json",
+    "script": "make_plots.py:plot4",
+    "output": "paper/plots/plot04_storage_scaling.pdf"
+  },
+  {
+    "figure": "plot05_gas",
+    "raw_input": "evm_gas_registry_v4.json",
+    "script": "make_plots.py:plot5",
+    "output": "paper/plots/plot05_gas.pdf"
+  },
+  {
+    "figure": "plot06_heatmap_nsl",
+    "raw_input": "v10_final.json",
+    "script": "make_plots.py:plot6",
+    "output": "paper/plots/plot06_heatmap_nsl.pdf"
+  },
+  {
+    "figure": "plot06_heatmap_unsw",
+    "raw_input": "v10_final.json",
+    "script": "make_plots.py:plot6",
+    "output": "paper/plots/plot06_heatmap_unsw.pdf"
+  },
+  {
+    "figure": "plot07_byzantine",
+    "raw_input": "v10_final.json",
+    "script": "make_plots.py:plot7",
+    "output": "paper/plots/plot07_byzantine.pdf"
+  },
+  {
+    "figure": "plot08_alpha",
+    "raw_input": "v10_final.json",
+    "script": "make_plots.py:plot8",
+    "output": "paper/plots/plot08_alpha.pdf"
+  },
+  {
+    "figure": "plot09_equivalence",
+    "raw_input": "v10_final.json",
+    "script": "make_plots.py:plot9",
+    "output": "paper/plots/plot09_equivalence.pdf"
+  },
+  {
+    "figure": "plot10_leakage",
+    "raw_input": "edge_overlap_audit.json",
+    "script": "make_plots.py:plot10",
+    "output": "paper/plots/plot10_leakage.pdf"
+  },
+  {
+    "figure": "plot11_perclass_nsl",
+    "raw_input": "multi_partial.json",
+    "script": "make_plots.py:plot11",
+    "output": "paper/plots/plot11_perclass_nsl.pdf"
+  },
+  {
+    "figure": "plot12_bulyan_feasibility",
+    "raw_input": "analytic (K>=4f+3)",
+    "script": "make_plots.py:plot12",
+    "output": "paper/plots/plot12_bulyan_feasibility.pdf"
+  }
+]

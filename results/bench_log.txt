@@ -1,0 +1,19 @@
+fedavg|K20       float=1.1ms fixed=8.4ms audited=43.6ms | store: upd=3770KB wit=93B
+fedavg|K50       float=2.6ms fixed=19.9ms audited=100.8ms | store: upd=9425KB wit=194B
+fedavg|K100      float=5.3ms fixed=55.4ms audited=272.9ms | store: upd=18851KB wit=352B
+multikrum|K20    float=14.4ms fixed=64.0ms audited=227.7ms | store: upd=3770KB wit=357B
+multikrum|K50    float=81.1ms fixed=334.8ms audited=1079.9ms | store: upd=9425KB wit=732B
+multikrum|K100   float=340.6ms fixed=1261.0ms audited=3872.2ms | store: upd=18851KB wit=1402B
+fltrust|K20      float=2.8ms fixed=503.6ms audited=1672.7ms | store: upd=3770KB wit=334B
+fltrust|K50      float=9.0ms fixed=1497.9ms audited=4663.5ms | store: upd=9425KB wit=642B
+fltrust|K100     float=16.8ms fixed=480017.3ms audited=485575.3ms | store: upd=18851KB wit=1167B
+median|K20       float=5.7ms fixed=31.3ms audited=111.4ms | store: upd=3770KB wit=84B
+median|K50       float=76.2ms fixed=89.6ms audited=324.4ms | store: upd=9425KB wit=84B
+median|K100      float=36.3ms fixed=115.5ms audited=451.9ms | store: upd=18851KB wit=84B
+trimmed_mean|K20 float=4.1ms fixed=50.9ms audited=163.5ms | store: upd=3770KB wit=90B
+trimmed_mean|K50 float=7.1ms fixed=77.9ms audited=266.9ms | store: upd=9425KB wit=91B
+trimmed_mean|K100 float=12.3ms fixed=130.5ms audited=473.3ms | store: upd=18851KB wit=91B
+rfa|K20          float=25.7ms fixed=120.9ms audited=370.3ms | store: upd=3770KB wit=1650B
+rfa|K50          float=47.5ms fixed=180.9ms audited=601.7ms | store: upd=9425KB wit=3814B
+rfa|K100         float=85.0ms fixed=266.5ms audited=896.1ms | store: upd=18851KB wit=7381B
+wrote overhead_breakdown.json + storage_breakdown.json

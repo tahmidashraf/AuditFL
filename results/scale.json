@@ -1,0 +1,58 @@
+{
+ "d": 2048,
+ "reps": 3,
+ "K": [
+  100,
+  250,
+  500,
+  1000,
+  2000
+ ],
+ "rows": [
+  {
+   "K": 100,
+   "verify_ms": 17.33200007583946,
+   "merkle_ms": 0.2589999930933118,
+   "median_ms": 10.49420004710555,
+   "multikrum_ms": 84.69500008504838,
+   "storage_MB": 1.6384,
+   "onchain_bytes": 32
+  },
+  {
+   "K": 250,
+   "verify_ms": 36.04099992662668,
+   "merkle_ms": 0.5583000602200627,
+   "median_ms": 15.648899949155748,
+   "multikrum_ms": 587.4783999752253,
+   "storage_MB": 4.096,
+   "onchain_bytes": 32
+  },
+  {
+   "K": 500,
+   "verify_ms": 130.42269996367395,
+   "merkle_ms": 1.765199936926365,
+   "median_ms": 57.01029999181628,
+   "multikrum_ms": 3393.343000090681,
+   "storage_MB": 8.192,
+   "onchain_bytes": 32
+  },
+  {
+   "K": 1000,
+   "verify_ms": 202.7078999672085,
+   "merkle_ms": 4.758499911986291,
+   "median_ms": 125.90149999596179,
+   "multikrum_ms": 11492.63589992188,
+   "storage_MB": 16.384,
+   "onchain_bytes": 32
+  },
+  {
+   "K": 2000,
+   "verify_ms": 497.6574999745935,
+   "merkle_ms": 5.925400066189468,
+   "median_ms": 240.41060009039938,
+   "multikrum_ms": null,
+   "storage_MB": 32.768,
+   "onchain_bytes": 32
+  }
+ ]
+}

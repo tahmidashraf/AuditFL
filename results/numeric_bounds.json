@@ -1,0 +1,33 @@
+{
+  "NSL-KDD": {
+    "dataset": "NSL-KDD",
+    "d": 24130,
+    "max_abs_Q": 6304,
+    "max_abs_Q_log2": 12.6,
+    "clip_bound_2^19": 524288,
+    "clip_frequency": 0.0,
+    "max_krum_score": 554313676,
+    "max_krum_score_log2": 29.0,
+    "int64_max_log2": 63
+  },
+  "Edge-IIoTset": {
+    "dataset": "Edge-IIoTset",
+    "d": 22466,
+    "max_abs_Q": 8616,
+    "max_abs_Q_log2": 13.1,
+    "clip_bound_2^19": 524288,
+    "clip_frequency": 0.0,
+    "max_krum_score": 3695046936,
+    "max_krum_score_log2": 31.8,
+    "int64_max_log2": 63
+  },
+  "TON-IoT": {
+    "dataset": "TON-IoT",
+    "d": 25794,
+    "max_abs_Q": 8725,
+    "max_abs_Q_log2": 13.1,
+    "clip_frequency": 0.0,
+    "max_krum_score": 2359818182,
+    "max_krum_score_log2": 31.1
+  }
+}

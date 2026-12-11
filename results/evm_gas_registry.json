@@ -1,0 +1,26 @@
+{
+  "compiler": "solc 0.8.24 (py-solc-x, optimizer runs=200)",
+  "deploy_gas": 730667,
+  "createSession_gas": 139341,
+  "commitRound_gas_first": 101558,
+  "commitRound_gas_steady": 84842,
+  "commitRound_gas_all": [
+    101558,
+    84842,
+    84842,
+    84842,
+    84842,
+    84842
+  ],
+  "dispute_gas": 32684,
+  "finalize_gas": 31501,
+  "security_checks": {
+    "E12_unauthorized_commit_reverts": true,
+    "E14_out_of_order_reverts": true,
+    "prev_binding_reverts": true,
+    "duplicate_session_reverts": true,
+    "finalize_disputed_reverts": true,
+    "early_finalize_reverts_checked_implicitly": true
+  },
+  "note": "real py-evm receipts; steady state = last of 6 commits"
+}

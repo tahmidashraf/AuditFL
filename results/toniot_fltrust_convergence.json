@@ -1,0 +1,6 @@
+{
+  "fltrust_toniot_none_f0_r30_f1": 0.0,
+  "fltrust_toniot_none_f0_r60_f1": 0.658,
+  "fedavg_toniot_none_f0_r30_f1": 0.794,
+  "note": "FLTrust converges slower than the 30-round budget on TON-IoT; recovers by 60 rounds"
+}
